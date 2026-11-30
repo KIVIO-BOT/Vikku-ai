@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA AI",
+  "description": "AI-powered App Reverse Engineer and UI Generator that analyzes mobile, web, and dashboard screenshots to recreate clean frontend interfaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
